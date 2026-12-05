@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-39",
-  "notes": "Beta build. Adds three experimental features, each off until turned on: a Git panel for the workspace folder, a workspace password that encrypts credential values in the workspace's files, and {{kbtr.env.NAME}} for values from the system's environment. Workspace export now carries pipelines; the built-in environment is named Default; requests and folders can be cloned from the collections sidebar.",
+  "notes": "New since 0.1.0-38:\n- Exports have an *Include credentials* tick, off by default: passwords, tokens, keys and secret variables are written empty unless it is on.\n- A workspace export carries its pipelines (experimental), and an import brings them back.\n- The built-in environment is named *Default* (was *No Environment*) and is listed last; empty environments are left out of an export.\n- Clone a request or a folder from the collections sidebar.\n- Rename a workspace from the switcher.\n- The app asks in its own dialog and shows its own hover messages.\n- The export and settings dialogs close with Escape.",
   "pub_date": "2026-12-05T03:13:57Z",
   "platforms": {
     "darwin-x86_64": {
