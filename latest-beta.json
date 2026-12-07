@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-39",
-  "notes": "New since 0.1.0-38:\n- Exports have an *Include credentials* tick, off by default: passwords, tokens, keys and secret variables are written empty unless it is on.\n- A workspace export carries its pipelines (experimental), and an import brings them back.\n- The built-in environment is named *Default* (was *No Environment*) and is listed last; empty environments are left out of an export.\n- Clone a request or a folder from the collections sidebar.\n- Rename a workspace from the switcher.\n- The app asks in its own dialog and shows its own hover messages.\n- The export and settings dialogs close with Escape.",
-  "pub_date": "2026-12-05T03:13:57Z",
+  "version": "0.1.0-40",
+  "notes": "New since 0.1.0-39:\n- A request with both an Auth tab credential and a typed `Authorization` header now sends one header, the Auth tab's. Before, the result depended on the auth type and the mode, and OAuth 2.0 in Direct mode sent both. The same holds for the header named in an API key.\n- The header row that is not sent is struck through and says so on hover. A Prepare script cannot change the Auth tab's header either; set auth to None to build `Authorization` in a script.\n- cURL export follows the same rule and no longer writes the typed header beside the Auth tab's credential.\n- The OAuth access token shown after a send is no longer written to the saved tabs or the request history.",
+  "pub_date": "2026-12-07T12:00:56Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbno1ZEVFU0Z1Um85K3RUV2k1VFlCV2hwVGk2aTBRc2pGVzZialEvTWc5Z3p0TCtlMjRzV1IvR2QzSFh0akd0ME85SmVoODRuVWV5UmUxeXNhSTJIS0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQwNDExCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKdEJwY2RTZFFTV2h1NVMvdGxXbkxHcmhLV25meERmQnNWRi8wMVllZE1KTk9KbUFuaUhaSzhDNFc5UjJWOGU0T2RvL3pBODJpelNMSUhHUXU5WXMvQlE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-39/kbootar-beta_0.1.0-39_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjdsM3ozZGVvK05rZklGcnFodzB6Z3R6K1MzalEwRURlTXdHTHhIcFgxLzcxUWVuV2RJcGNXNjdNSnJFeG00cTNCcTN4ZzNGQ3EyMTNyQXpiRm1lRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0ODM2CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKZlhVS2JzMDZmajdLNGhYeGVJenFrNzFtZDkrd1FFbUQ4NjQ0Nkp5azlxdUVJSHBwNnQ4UFpFM29nbExrYXJ3NXFwbGVHSUowNEhBeXpnbXJYMTAzQmc9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-40/kbootar-beta_0.1.0-40_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbno1ZEVFU0Z1Um85K3RUV2k1VFlCV2hwVGk2aTBRc2pGVzZialEvTWc5Z3p0TCtlMjRzV1IvR2QzSFh0akd0ME85SmVoODRuVWV5UmUxeXNhSTJIS0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQwNDExCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKdEJwY2RTZFFTV2h1NVMvdGxXbkxHcmhLV25meERmQnNWRi8wMVllZE1KTk9KbUFuaUhaSzhDNFc5UjJWOGU0T2RvL3pBODJpelNMSUhHUXU5WXMvQlE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-39/kbootar-beta_0.1.0-39_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjdsM3ozZGVvK05rZklGcnFodzB6Z3R6K1MzalEwRURlTXdHTHhIcFgxLzcxUWVuV2RJcGNXNjdNSnJFeG00cTNCcTN4ZzNGQ3EyMTNyQXpiRm1lRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0ODM2CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKZlhVS2JzMDZmajdLNGhYeGVJenFrNzFtZDkrd1FFbUQ4NjQ0Nkp5azlxdUVJSHBwNnQ4UFpFM29nbExrYXJ3NXFwbGVHSUowNEhBeXpnbXJYMTAzQmc9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-40/kbootar-beta_0.1.0-40_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjZLOTJQb0cyVks4dldLTEExZnNuRm5saTJQMGpxMDFFb0xzZ1RuMXpZMURmeGxBb3dSaURGK0c4aGZMUFlsWEgrQkYrdGphRk01VGxTenArVTNmQmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQxNDM1CWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTM5X3g2NC1zZXR1cC5leGUKcnZXK1Q1N2ZnMWZUN1ZhRUdHek5vVStyQlNBSVJXZk44Y0ZxL2xkTHNJSG9rZHVZbU12ZnN6TnNIY2t4eHU5b1JoYjE3dUVwSEJab3lraFhucmttQlE9PQo=",
