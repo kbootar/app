@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-40",
-  "notes": "New since 0.1.0-39:\n- A request with both an Auth tab credential and a typed `Authorization` header now sends one header, the Auth tab's. Before, the result depended on the auth type and the mode, and OAuth 2.0 in Direct mode sent both. The same holds for the header named in an API key.\n- The header row that is not sent is struck through and says so on hover. A Prepare script cannot change the Auth tab's header either; set auth to None to build `Authorization` in a script.\n- cURL export follows the same rule and no longer writes the typed header beside the Auth tab's credential.\n- The OAuth access token shown after a send is no longer written to the saved tabs or the request history.",
-  "pub_date": "2026-12-07T12:00:56Z",
+  "version": "0.1.0-41",
+  "notes": "New since 0.1.0-40:\n- JSON can be folded in the request body and in the response. Every line that opens an object or an array has an arrow beside its line number, the first line included. Folding changes only what is shown, never the body that is sent.\n- A folded block shows what it holds, such as `13 items` for an array or `11 members` for an object. An open block shows the same count beside its first line while the pointer is on that line.\n- A click on a fold arrow with Option held (Alt on Windows and Linux) folds, or opens, every block that the same object or array holds.\n- After a workspace ZIP import that brings settings, the sidebar switches to the view those settings name. Before, the sidebar stayed where it was while the app recorded the other view.\n- The Save button in Manage Environments has readable text in the light theme.",
+  "pub_date": "2026-12-08T17:26:56Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjdsM3ozZGVvK05rZklGcnFodzB6Z3R6K1MzalEwRURlTXdHTHhIcFgxLzcxUWVuV2RJcGNXNjdNSnJFeG00cTNCcTN4ZzNGQ3EyMTNyQXpiRm1lRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0ODM2CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKZlhVS2JzMDZmajdLNGhYeGVJenFrNzFtZDkrd1FFbUQ4NjQ0Nkp5azlxdUVJSHBwNnQ4UFpFM29nbExrYXJ3NXFwbGVHSUowNEhBeXpnbXJYMTAzQmc9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-40/kbootar-beta_0.1.0-40_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjB2K2NyZXFuSjhQV1dQSWhxZVJHbUpTN2JiaTRjZnhIVXk4TVhwQ1Y5d1lDem1zQ0xzU3BqS0tXM1crbmRUT2VLY1NXS2dnc1RwMnlXMW8ydXNpbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUwNzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKS1prNWs2RFQ0MDhKODJWakRrL09qbTU1YzAwWW4xUW9xdUpUSmgxWExzN0h4ZHAwWGZBNlB3Mi9BYndRUFRDSS8zOFkxckc4OFRpU0J6Q2RBRmhOREE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-41/kbootar-beta_0.1.0-41_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjdsM3ozZGVvK05rZklGcnFodzB6Z3R6K1MzalEwRURlTXdHTHhIcFgxLzcxUWVuV2RJcGNXNjdNSnJFeG00cTNCcTN4ZzNGQ3EyMTNyQXpiRm1lRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0ODM2CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKZlhVS2JzMDZmajdLNGhYeGVJenFrNzFtZDkrd1FFbUQ4NjQ0Nkp5azlxdUVJSHBwNnQ4UFpFM29nbExrYXJ3NXFwbGVHSUowNEhBeXpnbXJYMTAzQmc9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-40/kbootar-beta_0.1.0-40_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjB2K2NyZXFuSjhQV1dQSWhxZVJHbUpTN2JiaTRjZnhIVXk4TVhwQ1Y5d1lDem1zQ0xzU3BqS0tXM1crbmRUT2VLY1NXS2dnc1RwMnlXMW8ydXNpbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUwNzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKS1prNWs2RFQ0MDhKODJWakRrL09qbTU1YzAwWW4xUW9xdUpUSmgxWExzN0h4ZHAwWGZBNlB3Mi9BYndRUFRDSS8zOFkxckc4OFRpU0J6Q2RBRmhOREE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-41/kbootar-beta_0.1.0-41_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjZEbE9YaUxJS0RpY1hrdCs5bWIxbjgwVHZxRWNKY3pNdldTREtTRjhCcjllYWhOVlN5eWh2LytUM1l5OTZzZUM1Qy9ucmdLaTRaeUhmbW4yemFCV3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ1MzI1CWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTQwX3g2NC1zZXR1cC5leGUKNnRtelkvRzFIdlE4L1JRWmtZSGZISWNZbkxxU05GRG9GYW9NN3pSODBzOStQV0poL0hCTWdpZTZhU1Rqa2N4ajhHTzZwaG4wZ1A1Y254czZhSFpiQXc9PQo=",
