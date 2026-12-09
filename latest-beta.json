@@ -1,14 +1,14 @@
 {
   "version": "0.1.0-41",
   "notes": "New since 0.1.0-40:\n- JSON can be folded in the request body and in the response. Every line that opens an object or an array has an arrow beside its line number, the first line included. Folding changes only what is shown, never the body that is sent.\n- A folded block shows what it holds, such as `13 items` for an array or `11 members` for an object. An open block shows the same count beside its first line while the pointer is on that line.\n- A click on a fold arrow with Option held (Alt on Windows and Linux) folds, or opens, every block that the same object or array holds.\n- After a workspace ZIP import that brings settings, the sidebar switches to the view those settings name. Before, the sidebar stayed where it was while the app recorded the other view.\n- The Save button in Manage Environments has readable text in the light theme.",
-  "pub_date": "2026-12-08T17:26:56Z",
+  "pub_date": "2026-12-09T02:42:26Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjB2K2NyZXFuSjhQV1dQSWhxZVJHbUpTN2JiaTRjZnhIVXk4TVhwQ1Y5d1lDem1zQ0xzU3BqS0tXM1crbmRUT2VLY1NXS2dnc1RwMnlXMW8ydXNpbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUwNzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKS1prNWs2RFQ0MDhKODJWakRrL09qbTU1YzAwWW4xUW9xdUpUSmgxWExzN0h4ZHAwWGZBNlB3Mi9BYndRUFRDSS8zOFkxckc4OFRpU0J6Q2RBRmhOREE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbi9LbUtQVlppdDE1dm93MEN5cnBWbHdRY1NBN2cweGhVeXRYQTNBTEs5YS8rbmNIdms0Mm4vM2NjU0xWVmNaTk4vQ1pjYm4zemtmZTQzSklIWEdOOGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg0MTMwCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKb0tTRXFqTk1wb2xqVGRVTHdxMVgyVTBOMGF3SWFQcDdweVB3Wlh2NmxHaHVCVGxmWFRBWlJPYmsrcEpBUUtVdUZiYVIyU1lPVW1Ca2FjcWdadlR6Q2c9PQo=",
       "url": "https://github.com/kbootar/app/releases/download/v0.1.0-41/kbootar-beta_0.1.0-41_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjB2K2NyZXFuSjhQV1dQSWhxZVJHbUpTN2JiaTRjZnhIVXk4TVhwQ1Y5d1lDem1zQ0xzU3BqS0tXM1crbmRUT2VLY1NXS2dnc1RwMnlXMW8ydXNpbGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUwNzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKS1prNWs2RFQ0MDhKODJWakRrL09qbTU1YzAwWW4xUW9xdUpUSmgxWExzN0h4ZHAwWGZBNlB3Mi9BYndRUFRDSS8zOFkxckc4OFRpU0J6Q2RBRmhOREE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbi9LbUtQVlppdDE1dm93MEN5cnBWbHdRY1NBN2cweGhVeXRYQTNBTEs5YS8rbmNIdms0Mm4vM2NjU0xWVmNaTk4vQ1pjYm4zemtmZTQzSklIWEdOOGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg0MTMwCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKb0tTRXFqTk1wb2xqVGRVTHdxMVgyVTBOMGF3SWFQcDdweVB3Wlh2NmxHaHVCVGxmWFRBWlJPYmsrcEpBUUtVdUZiYVIyU1lPVW1Ca2FjcWdadlR6Q2c9PQo=",
       "url": "https://github.com/kbootar/app/releases/download/v0.1.0-41/kbootar-beta_0.1.0-41_universal.app.tar.gz"
     },
     "windows-x86_64": {
