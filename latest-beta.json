@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-42",
-  "notes": "New since 0.1.0-41:\n- A Compare tab beside the response shows what changed since an earlier send: by field for JSON and XML, by line for other text. Fields that always differ can be ignored.\n- Compare also covers the request: address, parameters, headers, auth, body, settings and scripts. Credentials are hidden until you show them.\n- Both bodies can be opened side by side, in two editors that scroll and fold together.\n- XML bodies are laid out for reading and can be folded, as JSON can.\n- Header names and their usual values are suggested while typing, in request tabs and in the request form of a pipeline.\n- To compare requests, each send in the history now keeps the values of the variables it used, as plain text. Variables that are secret or named like a credential are left out.\n- Dropdowns, labels and code samples are easier to read in all three themes.",
-  "pub_date": "2026-12-17T17:08:07Z",
+  "version": "0.1.0-43",
+  "notes": "Schedules (experimental): run a saved request or a pipeline on a schedule, with desktop notifications. Evaluations now lists passing kb.expect and kb.assert checks. Bottles look: solid labels and matching water.",
+  "pub_date": "2026-12-18T15:13:34Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnpoNjg0OXVxUDZiOStRdHVPRk9kckxtNm9WL1YrbGxKNy9mck9mY2FHenBpN2Y1Q1cvbkxHMEVwaDh6LzVlVDNZOERjbjdNSUxOSVFjN0RhWTFhcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI3MjYxCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKOVBDbDRqcTZTU0xmWEkzUCtYdmhTaGpra0kxdjY3c0pMaGs5OCs4MklpdFJGODZiU2hsSWVLNVc2Z211cHVjY1U4dnBNT1U4YWtveGZIRms5alkwQVE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-42/kbootar-beta_0.1.0-42_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbndZdjVWUDdXK2FjTEM2bkRvV3d2SytGM2tnRWxUbUlNejIxUjBGaXZWWHl1L1M5RWIvUy9TQVMxNVB6MGdYVVh4ZTFRM2lMdDBFcFN3SHpXOEY0RHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA2Nzk0CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKaS9Xa2hsWUtrQ3Q3djZPMms0V1krSVdmMERWMzI0dVZNeUFaODlDYVhRQXlnVXFGWmlucC9peE4vM1BuMGhqSjdyOEFrWWJLSGNyd2VzeUhQeFpYQlE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-43/kbootar-beta_0.1.0-43_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnpoNjg0OXVxUDZiOStRdHVPRk9kckxtNm9WL1YrbGxKNy9mck9mY2FHenBpN2Y1Q1cvbkxHMEVwaDh6LzVlVDNZOERjbjdNSUxOSVFjN0RhWTFhcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI3MjYxCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKOVBDbDRqcTZTU0xmWEkzUCtYdmhTaGpra0kxdjY3c0pMaGs5OCs4MklpdFJGODZiU2hsSWVLNVc2Z211cHVjY1U4dnBNT1U4YWtveGZIRms5alkwQVE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-42/kbootar-beta_0.1.0-42_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbndZdjVWUDdXK2FjTEM2bkRvV3d2SytGM2tnRWxUbUlNejIxUjBGaXZWWHl1L1M5RWIvUy9TQVMxNVB6MGdYVVh4ZTFRM2lMdDBFcFN3SHpXOEY0RHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA2Nzk0CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKaS9Xa2hsWUtrQ3Q3djZPMms0V1krSVdmMERWMzI0dVZNeUFaODlDYVhRQXlnVXFGWmlucC9peE4vM1BuMGhqSjdyOEFrWWJLSGNyd2VzeUhQeFpYQlE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-43/kbootar-beta_0.1.0-43_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjBtQzdoWXFnZlljbGtPOGQ5VmJmNWtIaDcvWmdvOEFVSmFVeFNjTnBqN1l2NnRoSk90RjgyNHNQaEJZVG13cmpzZzlzbWRNNVdBR2k4eXo5TkRLNEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwNjM2CWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTQyX3g2NC1zZXR1cC5leGUKc0tybVU2bFZFSVV6eVhISG5HbC9PMmE2dm1uTC9ueFJlWlR1VzRZdkFPRHNFY04ya21JNEpWaXd0RXhROTVvYmY5djhiRXB1S21iK01uYVZ5bGJWRHc9PQo=",
