@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-43",
-  "notes": "Schedules (experimental): run a saved request or a pipeline on a schedule, with desktop notifications. Evaluations now lists passing kb.expect and kb.assert checks. Bottles look: solid labels and matching water.",
-  "pub_date": "2026-12-18T15:13:34Z",
+  "version": "0.1.0-44",
+  "notes": "Schedules (experimental): a click on a schedule's notification now opens that run in the app.",
+  "pub_date": "2026-12-18T16:22:45Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbndZdjVWUDdXK2FjTEM2bkRvV3d2SytGM2tnRWxUbUlNejIxUjBGaXZWWHl1L1M5RWIvUy9TQVMxNVB6MGdYVVh4ZTFRM2lMdDBFcFN3SHpXOEY0RHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA2Nzk0CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKaS9Xa2hsWUtrQ3Q3djZPMms0V1krSVdmMERWMzI0dVZNeUFaODlDYVhRQXlnVXFGWmlucC9peE4vM1BuMGhqSjdyOEFrWWJLSGNyd2VzeUhQeFpYQlE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-43/kbootar-beta_0.1.0-43_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjlXZjVSbVR2anNTVytWVlhNRXBIelNDZFdPUzBJQkFHQzVGZWRudEpNc1BWcHREMWtOcDdiRTBCOWFmYjlNRTUrREVxWitldFlsQWExZ09oWEpKU1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwOTM5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKN0dTZlBGUVA2d1drRmVESVYxajZ5SVc1eTllNzRiWXdHNU13THQzWVVkaXhvd1BzTTBJLzhDem4zWFMwNitVSjU2a0lhcGVnM25DZW45YzZ0SG52REE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-44/kbootar-beta_0.1.0-44_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbndZdjVWUDdXK2FjTEM2bkRvV3d2SytGM2tnRWxUbUlNejIxUjBGaXZWWHl1L1M5RWIvUy9TQVMxNVB6MGdYVVh4ZTFRM2lMdDBFcFN3SHpXOEY0RHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA2Nzk0CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKaS9Xa2hsWUtrQ3Q3djZPMms0V1krSVdmMERWMzI0dVZNeUFaODlDYVhRQXlnVXFGWmlucC9peE4vM1BuMGhqSjdyOEFrWWJLSGNyd2VzeUhQeFpYQlE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-43/kbootar-beta_0.1.0-43_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjlXZjVSbVR2anNTVytWVlhNRXBIelNDZFdPUzBJQkFHQzVGZWRudEpNc1BWcHREMWtOcDdiRTBCOWFmYjlNRTUrREVxWitldFlsQWExZ09oWEpKU1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwOTM5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKN0dTZlBGUVA2d1drRmVESVYxajZ5SVc1eTllNzRiWXdHNU13THQzWVVkaXhvd1BzTTBJLzhDem4zWFMwNitVSjU2a0lhcGVnM25DZW45YzZ0SG52REE9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-44/kbootar-beta_0.1.0-44_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnhHa1loMC81VUhoNnZBbVJHbng1UVQrSFByV2FCZ25ZWGZqMWx4RGs2ejlKOG9QRTl6Wm5BRzZ5d0ZNbnU2azlxLyt3ZVJZV1NXZndQL0d3REJYdWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA3MzEzCWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTQzX3g2NC1zZXR1cC5leGUKajVERW0xNHgrVTFFeDdMcXVRdjZwWTJsRFFIZFhpbVZFVUxaNnRTWkhjdzUwaFJoeUM2dE0rTmFPdkRSanVQNHF3QUN1b3V4Y3Jvb2lRYTIwTFo4RHc9PQo=",
