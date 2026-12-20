@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-45",
-  "notes": "Schedules (experimental): cron expressions with examples and a plain-words reading; a coloured dot, the run time and what ran on each notification; the menu bar menu lists the schedules; Quit warns that schedules will stop; one switch for all schedules. Save to Collection can create the collection.",
-  "pub_date": "2026-12-19T05:29:18Z",
+  "version": "0.1.0-46",
+  "notes": "Schedules (experimental): a certificate check for any host, with a warning on a response and for workspace certificates near their end; a schedule's result as a message to Telegram or to a webhook (Kbootar JSON, Slack, Discord, ntfy), with a choice of channels for each schedule; past runs, pause from the menu bar, a test notification; fuller schedule rows. A notification when an update is waiting. The new tab button sits beside the last tab. The version is shown in Settings, and the update check reports what it found.",
+  "pub_date": "2026-12-20T06:10:27Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjFISW4wM0htUHRabUZHME9SdkdMNlM1K2Q0UGRqQUpvRGZHcGpYVTQzRHpxR0pLUWoycGxQNWNZVjBvem5BMUhmbmtDWStMQ0thUE1Sbkx1cDU2L3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU4MTMwCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKcGFhcUVFMWsyTEFPSC9NdFNJN0pFUW9KbXZ0QW9MMDNzOWlVUWVSWVM4L3p1dFdvdWJLQ21zUHd0ek4zSXNUbkxkMFlkeThpWGZVeUlxb1l2UHNlQWc9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-45/kbootar-beta_0.1.0-45_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnhFSVJTU1B6c1AvYTRGOUFQWElreFk5cEM2aWhRaXpNZDV1TDIrbnE2bWlVeHFVUUV5SU42SU1OK3RmMG5xNzBhSGFVOFB2T29KTm9VZUVxZTg3T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ3MDA4CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWUZweEppT1pyZ1F4TlFhakdUWEJwa2VxTG5YU0ZjNWdCRkVOZCs1bHlQNmNhbUdhb2NycVhqYUh0Q0xVTmxabWtwMUx6Ly91a0tjazlkZjhrWWVCQ0E9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-46/kbootar-beta_0.1.0-46_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjFISW4wM0htUHRabUZHME9SdkdMNlM1K2Q0UGRqQUpvRGZHcGpYVTQzRHpxR0pLUWoycGxQNWNZVjBvem5BMUhmbmtDWStMQ0thUE1Sbkx1cDU2L3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU4MTMwCWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKcGFhcUVFMWsyTEFPSC9NdFNJN0pFUW9KbXZ0QW9MMDNzOWlVUWVSWVM4L3p1dFdvdWJLQ21zUHd0ek4zSXNUbkxkMFlkeThpWGZVeUlxb1l2UHNlQWc9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-45/kbootar-beta_0.1.0-45_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnhFSVJTU1B6c1AvYTRGOUFQWElreFk5cEM2aWhRaXpNZDV1TDIrbnE2bWlVeHFVUUV5SU42SU1OK3RmMG5xNzBhSGFVOFB2T29KTm9VZUVxZTg3T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ3MDA4CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWUZweEppT1pyZ1F4TlFhakdUWEJwa2VxTG5YU0ZjNWdCRkVOZCs1bHlQNmNhbUdhb2NycVhqYUh0Q0xVTmxabWtwMUx6Ly91a0tjazlkZjhrWWVCQ0E9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-46/kbootar-beta_0.1.0-46_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjhZakcybEhnUG5EK1JpWU9lbXFqQzdFbWFuTE5qc1ZSYkNqZTdsYzVDd3BrMHROMjRobll3UFVkZ3hFYTZNTjV2RXMwV016cE4zZHA4TjRJY283TndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY2NTU4CWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTQ1X3g2NC1zZXR1cC5leGUKb1hTemErWVVJT2lWOUYyaHRZNUFpdWVzRWdYaXNDVmQzNy9JWk5lKzNTTmN0TnlRWlJ6cHlxYjcyeSs5emV6RUdOajYxM3QvSzZ3U0FsS1hNT0ZxQ0E9PQo=",
