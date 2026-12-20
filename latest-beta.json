@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-50",
-  "notes": "Schedules: a run that came due while Kbootar was closed is made up for once when it is opened again, and says it ran late. The menu bar icon carries a mark: green when schedules are fine, red when one failed, an orange pause sign while they are paused.",
-  "pub_date": "2026-12-20T12:15:54Z",
+  "version": "0.1.0-51",
+  "notes": "Pipelines and Schedules are now there for everyone: the Pipelines tab is in the sidebar and Schedules sits at the bottom of it. Pipelines are drawn as Bottles or Plain.",
+  "pub_date": "2026-12-20T17:46:30Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjQ2K1QzMWRzMzZTeHBtNU9Qb2NMUzB1SU1zSmxIRWUvdDFYVkdUWUxaSmVkNFl4dWpaNStRZzVva292UUFpajhsT1Y4ODlpSEFLcHpnUVI0MzlQM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY4OTM1CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKcnNIdlJIL0pPWldTajUrZHJSMUVWc0l1UzliTUovbDNHanBKZkFFTkhMR1BYZDFranUwRUNSZUZXWVpSNklGLzJEaTc3YXhHVUJPc1l3SmsxeW1LQkE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-50/kbootar-beta_0.1.0-50_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnkvQXk2dmp2Q2g1QkVJemJEODJXYzFveWQwcXl4QUd2WjhWSm9QaEJMQkhJaElDN3AzaGFSanB6VzdLcnd5YitmYUZsNVRrYlQveW5wM2pVTFQ1ZHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4NzY5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKTW1FbkFzeHpVV2REL2c5Q3RaZUN2cFg0WmpEWU9WSHlOOGVTbkVCUmhUaWNtQ2hIdzUxVFZPOENFb1NDWkZCRjNiSjBsOUNYcEcwQWlHbE51SUJnQmc9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-51/kbootar-beta_0.1.0-51_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjQ2K1QzMWRzMzZTeHBtNU9Qb2NMUzB1SU1zSmxIRWUvdDFYVkdUWUxaSmVkNFl4dWpaNStRZzVva292UUFpajhsT1Y4ODlpSEFLcHpnUVI0MzlQM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY4OTM1CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKcnNIdlJIL0pPWldTajUrZHJSMUVWc0l1UzliTUovbDNHanBKZkFFTkhMR1BYZDFranUwRUNSZUZXWVpSNklGLzJEaTc3YXhHVUJPc1l3SmsxeW1LQkE9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-50/kbootar-beta_0.1.0-50_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnkvQXk2dmp2Q2g1QkVJemJEODJXYzFveWQwcXl4QUd2WjhWSm9QaEJMQkhJaElDN3AzaGFSanB6VzdLcnd5YitmYUZsNVRrYlQveW5wM2pVTFQ1ZHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4NzY5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKTW1FbkFzeHpVV2REL2c5Q3RaZUN2cFg0WmpEWU9WSHlOOGVTbkVCUmhUaWNtQ2hIdzUxVFZPOENFb1NDWkZCRjNiSjBsOUNYcEcwQWlHbE51SUJnQmc9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-51/kbootar-beta_0.1.0-51_universal.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjNINDNxNXZEcDh2QlZDdjk0cXZNYWc5aW94QUVTZHNDOGxSSEJRK1NiZjZkQkxCaVVjRkxNNVRnUVZwaHg2YXVXSEZhREtwM0Q4eDVOM3hCanlSaXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY5Mzc0CWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTUwX3g2NC1zZXR1cC5leGUKWDNQNHJhTUl5WUhrT2pMSHFZK1h5U1p1Q0daS2x0S2pxSnBzaTBlRjZyWDdUK0ViUjNoRk9qaGhoMkZ0cjMxNlVqeVJQK2dmRDJrVDJCcFU5ZnZvQ3c9PQo=",
