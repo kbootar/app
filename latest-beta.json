@@ -1,14 +1,14 @@
 {
   "version": "0.1.0-46",
-  "notes": "Schedules (experimental): a certificate check for any host, with a warning on a response and for workspace certificates near their end; a schedule's result as a message to Telegram or to a webhook (Kbootar JSON, Slack, Discord, ntfy), with a choice of channels for each schedule; past runs, pause from the menu bar, a test notification; fuller schedule rows. A notification when an update is waiting. The new tab button sits beside the last tab. The version is shown in Settings, and the update check reports what it found.",
-  "pub_date": "2026-12-20T06:10:27Z",
+  "notes": "Schedules (experimental): a certificate check for any host, with a warning on a response and for workspace certificates near their end; a schedule's result as a message to Telegram or to a webhook (Kbootar JSON, Slack, Discord, ntfy), with a choice of channels for each schedule; a play button to run a schedule now; past runs, pause from the menu bar, a test notification; fuller schedule rows. A notification when an update is waiting. The new tab button sits beside the last tab. The version is shown in Settings, and the update check reports what it found.",
+  "pub_date": "2026-12-20T06:50:21Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnhFSVJTU1B6c1AvYTRGOUFQWElreFk5cEM2aWhRaXpNZDV1TDIrbnE2bWlVeHFVUUV5SU42SU1OK3RmMG5xNzBhSGFVOFB2T29KTm9VZUVxZTg3T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ3MDA4CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWUZweEppT1pyZ1F4TlFhakdUWEJwa2VxTG5YU0ZjNWdCRkVOZCs1bHlQNmNhbUdhb2NycVhqYUh0Q0xVTmxabWtwMUx6Ly91a0tjazlkZjhrWWVCQ0E9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjNRb3JjOWk5NDh0eSs2VzM5RURwb0dQMGFkbFBVa1IwalkxZ2I4amZOWkJhRmZwWUNrb0YydFdUWFQyQmlJVW1CekFjQzg2cjVVbVE3dEVVU0k2M3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ5Mzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWE9kUFprMkVrL3hDTkppODROM3Zydm9BVUQvZk0vUlNJMk9VbEs4QlNaNlVYNVFmdjBzL1krT0dyRGJoa2pxYlFOQytpaXBYcDUyM1g5S1QwWUZpQWc9PQo=",
       "url": "https://github.com/kbootar/app/releases/download/v0.1.0-46/kbootar-beta_0.1.0-46_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbnhFSVJTU1B6c1AvYTRGOUFQWElreFk5cEM2aWhRaXpNZDV1TDIrbnE2bWlVeHFVUUV5SU42SU1OK3RmMG5xNzBhSGFVOFB2T29KTm9VZUVxZTg3T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ3MDA4CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWUZweEppT1pyZ1F4TlFhakdUWEJwa2VxTG5YU0ZjNWdCRkVOZCs1bHlQNmNhbUdhb2NycVhqYUh0Q0xVTmxabWtwMUx6Ly91a0tjazlkZjhrWWVCQ0E9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjNRb3JjOWk5NDh0eSs2VzM5RURwb0dQMGFkbFBVa1IwalkxZ2I4amZOWkJhRmZwWUNrb0YydFdUWFQyQmlJVW1CekFjQzg2cjVVbVE3dEVVU0k2M3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ5Mzk5CWZpbGU6a2Jvb3RhciBCZXRhLmFwcC50YXIuZ3oKWE9kUFprMkVrL3hDTkppODROM3Zydm9BVUQvZk0vUlNJMk9VbEs4QlNaNlVYNVFmdjBzL1krT0dyRGJoa2pxYlFOQytpaXBYcDUyM1g5S1QwWUZpQWc9PQo=",
       "url": "https://github.com/kbootar/app/releases/download/v0.1.0-46/kbootar-beta_0.1.0-46_universal.app.tar.gz"
     },
     "windows-x86_64": {
