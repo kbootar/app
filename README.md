@@ -16,6 +16,9 @@ This repo holds releases only — no source code lives here.
 - Remote Executor mode — send requests through a service you run on another machine or network
 - Pre-request and test scripts
 - History, grouped by host
+- Pipelines — chain saved requests with If, Repeat, Parallel, checks and scripts on a canvas, and keep each run's results
+- Git panel — stage, commit, fetch, pull and push the workspace's collections, environments and pipelines, with branches and remotes
+- Workspace password — once set, credential fields and secret variables are written to the workspace's files encrypted, so they can be committed
 - Auto-updates
 
 ## See it in action
@@ -52,6 +55,15 @@ This repo holds releases only — no source code lives here.
 
 **Response viewer — raw/preview toggle and search**
 ![Response viewer](gifs/response-viewer.gif)
+
+**Pipelines — chain requests and checks, and see the path a run took**
+![Pipelines](gifs/pipelines.gif)
+
+**Git panel — stage, commit and review changes without leaving the app**
+![Git panel](gifs/git-panel.gif)
+
+**Workspace password — encrypt the secrets a workspace keeps in its files**
+![Workspace password](gifs/workspace-password.gif)
 
 ## Remote Executor
 
