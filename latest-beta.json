@@ -12,8 +12,8 @@
       "url": "https://github.com/kbootar/app/releases/download/v0.1.0-53/kbootar-beta_0.1.0-53_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjFudmw0OFlESUdEYm1uSkN2V1ZCRDBYbHpVeHZrNHVZbnVXaXQ3eFh4YnZuWW4ySHVNQ3ZRbis3ZnpoMHRmRE9UemFkVms2Z1dLZHZuS1gwRUZhaEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5NzMxCWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTUyX3g2NC1zZXR1cC5leGUKcjdHSWx5WUZBaWVndWZtVWtQdnZCWXgrZkd2RVFRWFZIeGtjNlVQVWtIMnd1UmQ3WUREVkVxY2cxWXJxMGVDd2lNL3V4TDM3b0NyVXZ3SGVBVmZQQnc9PQo=",
-      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-52/kbootar-beta_0.1.0-52_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWEt6NmlZY3RTbjZ0YVpLMlNsNDdNNk9YYUpCeVFIOEVUQndrMVN5azNXaWxPZ2tzSGVYN2JzbkdLVzI3bmdCUDIzK2JXVU0wajZPd3VRZTlLZ3VZdjlpTkpMcjV1dndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwNzgyCWZpbGU6a2Jvb3Rhci1iZXRhXzAuMS4wLTUzX3g2NC1zZXR1cC5leGUKdzl2K1Z1SjJrTkIvbi84a29uTXp2WitYbUNUZHN5ZEoxS2llSVRxR2t5U1E0Z2RQUExkVHBySmdNMDFRbXQwd2NoVk9xUDBMNW9reWRTdW55TC9BQWc9PQo=",
+      "url": "https://github.com/kbootar/app/releases/download/v0.1.0-53/kbootar-beta_0.1.0-53_x64-setup.exe"
     }
   }
 }
